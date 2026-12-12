@@ -8,4 +8,4 @@ Project knowledge for this repository lives in the Zigma knowledge base, not her
 
 Find other notes from the [knowledge base index](../z-knowledge-base/README.md). If these links do not resolve, the knowledge base is missing from `<workspace>/zigma/z-knowledge-base`: follow its `SETUP.md` or tell the user.
 
-Do not add detailed documentation, session notes or `.notes/` to this repository. When a change makes a note inaccurate, update the note in the knowledge base.
+Create or update reusable project notes directly in the shared knowledge base as you work. For questions, find the relevant note and verify current behavior against its sources.
